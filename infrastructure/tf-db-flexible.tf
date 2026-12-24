@@ -25,6 +25,7 @@ module "postgresql" {
   common_tags         = var.common_tags
   business_area       = "cft"
   pgsql_version       = "15"
+  pgsql_sku           = var.pg_sku
   subnet_suffix       = "expanded"
   service_criticality = var.env == "prod" ? var.service_criticality : 1
 
